@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-langchain
-  version: "0.64.1"
+  version: "0.64.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_langchain-${{ version }}.tar.gz
-  sha256: cdd3e4d8e0eec9db176dbddd57922417361185428b3bc659f2e1b79d11475111
+  sha256: ff578e1c46ef8629995033310b2525e6b1ef35f6f1cdd467b3579a106425ed30
 
 build:
   number: 0
@@ -26,7 +26,7 @@ requirements:
     - python >=${{ python_min }}
     - opentelemetry-api >=1.38.0,<2.0.0
     - opentelemetry-instrumentation >=0.59b0
-    - opentelemetry-semantic-conventions >=0.59b0
+    - opentelemetry-semantic-conventions >=0.63b1
     - opentelemetry-semantic-conventions-ai >=0.5.1,<0.6.0
   run_constraints:
     - langchain >=0.3.15,<0.4.0
